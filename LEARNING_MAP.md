@@ -69,6 +69,8 @@ flowchart LR
 
 **Adopted** means a change was approved and merged into the project. It does *not* mean its real-world benefit is proven. A claim that is superseded stays visible through its dated record and links to the replacement; don't rewrite history to make the past appear more certain.
 
+**Candidate under review** · [OGM-20261225-01 — Continuity of Authority](learning/reviews/2026-12-25-continuity-of-authority-candidate.md) asks whether checking that earlier approval still covers a pending action can protect human agency (P-03) and privacy (P-06) while preserving useful progress (P-07). It applies P-02 to a case where permission changes within an unchanged session. The observation remains tentative.
+
 For review entries and required audit fields, see [learning/README.md](learning/README.md). For experiments, see [EXPERIMENTS.md](EXPERIMENTS.md). The [initial foundation record](learning/reviews/2026-11-07-foundation.md) is the first recorded milestone.
 
 ## Maintainer principle
